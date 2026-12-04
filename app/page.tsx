@@ -37,7 +37,7 @@ export default function Home() {
             <a className="work-preview" href={project.url} target="_blank" rel="noreferrer" aria-label={`Visit ${project.name}`}><Image src={project.image} alt={project.imageAlt} width={1280} height={720} sizes="(max-width: 640px) 92vw, 440px" priority /></a>
             <div className="work-card-heading"><h3><a href={project.url} target="_blank" rel="noreferrer">{project.name} <FiArrowUpRight aria-hidden="true" /></a></h3><span>{project.category}</span></div>
             <p>{project.description}</p>
-            <div className="work-links"><span>{project.technologies}</span>{project.secondaryUrl && <a href={project.secondaryUrl} target="_blank" rel="noreferrer">{project.secondaryLabel} ↗</a>}</div>
+            <div className="work-links"><span>{project.technologies}</span></div>
           </article>)}</div>
         </section>
         <PortfolioDetails variant="archive" />
