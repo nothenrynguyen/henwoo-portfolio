@@ -34,8 +34,8 @@ export default function PortfolioDetails({ variant }: { variant: "experience" | 
   const item = typeof selection === "number" ? experience[selection] : null;
   return <>
     {variant === "experience" && <section id="experience" className="experience-section section-wrap">
-      <div className="section-label"><h2>Experience</h2><span>Click a role for details ↗</span></div>
-      <div className="experience-list">{experience.map((item, index) => <button className="experience-trigger" key={item.company} onClick={() => setSelection(index)} aria-haspopup="dialog"><span className="exp-company">{item.company}</span><span className="exp-position"><span className="exp-role">{item.title}</span><span className="exp-summary">{item.summary}</span></span><span className="exp-date">{item.date}</span><span className="details-plus" aria-hidden="true">↗</span></button>)}</div>
+      <div className="section-label"><h2>Experience</h2></div>
+      <div className="experience-list">{experience.map((item, index) => <button className="experience-trigger" key={item.company} onClick={() => setSelection(index)} aria-haspopup="dialog"><span className="exp-company">{item.company}</span><span className="exp-position"><span className="exp-role">{item.title}</span><span className="exp-summary">{item.summary}</span></span><span className="exp-date">{item.date}</span></button>)}</div>
     </section>}
     {variant === "archive" && <section className="archive-section section-wrap"><button className="archive-trigger" onClick={() => setSelection("archive")} aria-haspopup="dialog"><span><span className="archive-title">Other projects</span></span><span className="archive-toggle">View archive <span aria-hidden="true">↗</span></span></button></section>}
     <dialog ref={dialog} className={`portfolio-dialog ${selection === "archive" ? "archive-dialog" : ""}`} aria-labelledby={titleId} onCancel={() => setSelection(null)} onClick={event => { if (event.target === event.currentTarget) setSelection(null); }}>

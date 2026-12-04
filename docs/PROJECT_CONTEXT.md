@@ -72,6 +72,12 @@ Detailed setup notes: `docs/SETUP_WINDOWS.md`
 - Added a branded Doko cover and restrained hover/focus feedback to the Selected work previews.
 - Removed Visit links from the Other projects archive so archived entries only link to source repositories.
 
+### 2026-12-04 - Refine experience and project copy
+
+- Removed Empluzzed's resume-style ingestion paragraph and revised the About interests line to include snowboarding.
+- Simplified Keck Medicine, Garrick Institute, and Daily Bruin labels; updated Garrick Institute and Daily Bruin titles to Software Engineer Intern.
+- Removed the experience detail hint and row arrows while preserving clickable detail dialogs.
+
 ### 2026-11-16 - Updated graduation photo and small portfolio edits
 
 - Replaced the previous graduation-together photo with the supplied updated image, retaining its first/leftmost position.

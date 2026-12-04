@@ -5,7 +5,7 @@
     "I'm a software engineer building clean, intuitive web experiences and learning how to design reliable, scalable systems. I studied computer science at UCLA and am now pursuing my master's at USC.",
     "At Keck Medicine of USC, I build research tools with React, FastAPI, and PostgreSQL. Previously, I worked on Vitu’s employee intranet and research and student-publication tools at UCLA.",
     "Previously, I was active on campus through Creative Labs, the Garrick Institute for the Risk Sciences, and the Daily Bruin — building real-time analytics pipelines, React dashboards for ML research tools, and UI components for UCLA's daily newspaper. Across all three, I focused on shipping clean, reliable interfaces for real users, from 50+ product testers to 5,000+ daily readers.",
-    "Outside of work, you can usually find me playing volleyball, making music, or spending time with friends."
+    "Outside of work, you can find me snowboarding, playing volleyball, and making music."
   ],
   "socialLinks": {
     "github": "https://github.com/nothenrynguyen",
@@ -20,7 +20,7 @@
     "src": "/images/personal/profile-square.png",
     "alt": "Henry Nguyen in graduation regalia at UCLA"
   },
-  "personalNote": "Outside of work, you can usually find me playing volleyball, making music, or spending time with friends.",
+  "personalNote": "Outside of work, you can find me snowboarding, playing volleyball, and making music.",
   "sideProjects": [
     {
       "prefix": "I'm also building ",

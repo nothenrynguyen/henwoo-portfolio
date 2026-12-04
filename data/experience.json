@@ -1,6 +1,6 @@
 [
   {
-    "company": "Keck Medicine of USC",
+    "company": "Keck Medicine",
     "title": "Software Engineer Intern · Research Software",
     "date": "Sep 2026 – Present",
     "summary": "Research data pipelines, processing jobs, and analysis tools.",
@@ -59,9 +59,9 @@
     "summary": "Real-time analytics, event pipelines, and live dashboards."
   },
   {
-    "company": "Garrick Institute, UCLA",
+    "company": "Garrick Institute",
     "companyUrl": "https://risksciences.ucla.edu",
-    "title": "Software Developer · Research Team",
+    "title": "Software Engineer Intern",
     "date": "Jun 2025 – Dec 2025",
     "summary": "Dashboards and Python APIs for comparing risk models.",
     "description": [
@@ -78,9 +78,9 @@
     "quote": ""
   },
   {
-    "company": "Daily Bruin, UCLA",
+    "company": "Daily Bruin",
     "companyUrl": "https://dailybruin.com",
-    "title": "Software Developer · Student Organization",
+    "title": "Software Engineer Intern",
     "date": "Oct 2024 – Jun 2025",
     "summary": "Event pages and reusable components for the student newspaper.",
     "description": [
