@@ -112,6 +112,7 @@ h2 { font-size: 17px; font-weight: 550; letter-spacing: -.3px; margin: 0; }
   .work-card-heading>span { font-size: 10px; }
   .section-heading>span { font-size: 10px; }
   .about-section { grid-template-columns: 1fr; gap: 16px; margin-bottom: 35px; }
+  .about-desktop-break { display: none; }
   .site-footer { flex-wrap: wrap; gap: 22px; }
   .site-footer .social-icons { order: 3; width: 100%; justify-content: space-between; }
   .archive-grid { grid-template-columns: 1fr; }

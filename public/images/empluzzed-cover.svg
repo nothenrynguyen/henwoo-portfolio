@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 800" fill="none">
+  <rect width="1280" height="800" fill="#100E17"/>
+  <circle cx="1050" cy="175" r="240" fill="#7065F5" fill-opacity=".055"/>
+  <g transform="translate(76 92)" fill="#F3EFFB">
+    <path d="M34 0c-9 8-15 21-18 34l14 14C43 45 56 39 64 30c5-7 8-16 9-27-11 1-20 4-27 9L34 0Zm16 16a7 7 0 1 1 0 14 7 7 0 0 1 0-14ZM12 32 2 43l16-1-6-10Zm19 19-1 16 11-10-10-6Z"/>
+  </g>
+  <text x="162" y="138" fill="#F3EFFB" font-family="Arial, Helvetica, sans-serif" font-size="43" font-weight="700" letter-spacing="-1.5">empluzzed</text>
+  <text x="640" y="235" text-anchor="middle" fill="#A991CB" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" letter-spacing="5">YOUR NEXT OPPORTUNITY</text>
+  <text x="640" y="312" text-anchor="middle" fill="#F3EFFB" font-family="Arial, Helvetica, sans-serif" font-size="55" font-weight="500" letter-spacing="-2">Search for</text>
+  <text x="640" y="382" text-anchor="middle" fill="#8571FF" font-family="Arial, Helvetica, sans-serif" font-size="59" font-weight="700" letter-spacing="-2.5">software engineering</text>
+  <text x="640" y="431" text-anchor="middle" fill="#E9E5F0" font-family="Arial, Helvetica, sans-serif" font-size="31" font-weight="400" letter-spacing="-.7">internships or early-career roles</text>
+  <text x="640" y="478" text-anchor="middle" fill="#A59CAD" font-family="Arial, Helvetica, sans-serif" font-size="21">A free, all-in-one job aggregator</text>
+  <circle cx="582" cy="519" r="6" fill="#32D583"/>
+  <text x="599" y="526" fill="#D8D3DF" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="600">Currently live</text>
+  <rect x="82" y="581" width="535" height="155" rx="12" fill="#171420" stroke="#FFFFFF" stroke-opacity=".11"/>
+  <rect x="663" y="581" width="535" height="155" rx="12" fill="#171420" stroke="#FFFFFF" stroke-opacity=".11"/>
+  <text x="116" y="624" fill="#F3EFFB" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="600">Current Internships</text>
+  <text x="116" y="677" fill="#927DFF" font-family="Arial, Helvetica, sans-serif" font-size="36" font-weight="700">4,158</text>
+  <text x="225" y="676" fill="#B2AABF" font-family="Arial, Helvetica, sans-serif" font-size="18">total listings</text>
+  <text x="116" y="713" fill="#A991CB" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="600">Browse internships  </text>
+  <text x="697" y="624" fill="#F3EFFB" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="600">Current Early-career Jobs</text>
+  <text x="697" y="677" fill="#927DFF" font-family="Arial, Helvetica, sans-serif" font-size="36" font-weight="700">2,721</text>
+  <text x="807" y="676" fill="#B2AABF" font-family="Arial, Helvetica, sans-serif" font-size="18">total listings</text>
+  <text x="697" y="713" fill="#A991CB" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="600">Browse early-career jobs  </text>
+</svg>

@@ -13,7 +13,7 @@ Keep it short, current, and decision-focused.
 - Compact single-column portfolio, approximately 940px wide, dark neutral background with restrained purple accents.
 - Name, role, social icons, short introduction, and education appear first.
 - Experience rows appear before two side-by-side project previews: Empluzzed and Doko.
-- Empluzzed uses a cleaned high-resolution homepage image; Doko uses a branded cover until an app screenshot is available.
+- Empluzzed uses a custom vector cover with a flat, cool near-black violet background and original listing counts; Doko uses a branded cover until an app screenshot is available.
 - Experience and archived projects open native dialogs with internal scrolling, focus restoration, and preserved document position.
 - `StudioMotion.tsx` renders a subtle canvas particle/orbit background reacting to mouse and scroll. Content remains stationary.
 - Local Windows preview: `npm run dev -- --webpack --hostname 127.0.0.1 --port 3001`.
@@ -65,6 +65,11 @@ Detailed setup notes: `docs/SETUP_WINDOWS.md`
 - Append session log entry every working session.
 
 ## 8) Session Log (Append Newest on Top)
+
+### 2026-12-04 - Refine About and Empluzzed cover
+
+- Added desktop-only paragraph breaks to the About copy; they collapse on mobile.
+- Replaced the Empluzzed screenshot with a smooth violet vector cover, no navigation or dotted field, and listing counts of 4,158 internships and 2,721 early-career jobs.
 
 ### 2026-12-04 - Refresh Empluzzed preview image
 
