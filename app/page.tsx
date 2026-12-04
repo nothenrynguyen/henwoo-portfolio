@@ -32,13 +32,13 @@ export default function Home() {
         </section>
         <PortfolioDetails variant="experience" />
         <section id="work" className="work-section" aria-labelledby="work-title">
-          <div className="section-heading"><h2 id="work-title">Selected work</h2><span>Two projects you can use.</span></div>
+          <div className="section-heading"><h2 id="work-title">Selected work</h2><span>Two projects I&apos;m building.</span></div>
           <div className="work-grid">{featuredWork.map(project => <article className="work-card" id={project.slug} key={project.slug}>
             <a className="work-preview" href={project.url} target="_blank" rel="noreferrer" aria-label={`Visit ${project.name}`}><Image src={project.image} alt={project.imageAlt} width={1280} height={720} sizes="(max-width: 640px) 92vw, 440px" priority /></a>
             <div className="work-card-heading"><h3><a href={project.url} target="_blank" rel="noreferrer">{project.name} <FiArrowUpRight aria-hidden="true" /></a></h3><span>{project.category}</span></div>
             <p>{project.description}</p>
             {"engineering" in project && <p className="work-engineering">{project.engineering}</p>}
-            <div className="work-links"><span>{project.technologies}</span><a href={project.secondaryUrl} target="_blank" rel="noreferrer">{project.secondaryLabel} ↗</a></div>
+            <div className="work-links"><span>{project.technologies}</span>{project.secondaryUrl && <a href={project.secondaryUrl} target="_blank" rel="noreferrer">{project.secondaryLabel} ↗</a>}</div>
           </article>)}</div>
         </section>
         <PortfolioDetails variant="archive" />

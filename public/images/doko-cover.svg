@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 800" fill="none">
+  <rect width="1280" height="800" fill="#100E17"/>
+  <path d="M0 650h1280v150H0z" fill="#171321"/>
+  <circle cx="1030" cy="175" r="270" fill="#7065F5" fill-opacity=".08"/>
+  <g fill="#7065F5" shape-rendering="crispEdges" transform="translate(170 250) scale(18)">
+    <path d="M0 0h3v1h-3zM0 1h1v2h-1zM3 1h1v2h-1zM0 3h3v1h-3zM6 0h2v1h-2zM5 1h1v2h-1zM8 1h1v2h-1zM6 3h2v1h-2zM0 5h1v4h-1zM3 5h1v1h-1zM2 6h1v1h-1zM1 7h1v1h-1zM2 8h2v1h-2zM6 5h2v1h-2zM5 6h1v2h-1zM8 6h1v2h-1zM6 8h2v1h-2z"/>
+  </g>
+  <text x="420" y="405" fill="#F3EFFB" font-family="Arial, Helvetica, sans-serif" font-size="112" font-weight="700" letter-spacing="10">DOKO</text>
+  <text x="425" y="480" fill="#A9A0B9" font-family="Arial, Helvetica, sans-serif" font-size="22" letter-spacing="5">SHOWS / FRIENDS / EVENT BOARDS</text>
+  <text x="170" y="710" fill="#8D82A0" font-family="Arial, Helvetica, sans-serif" font-size="19" letter-spacing="3">IOS-FIRST APP FOR RAVERS AND FESTIVAL-GOERS</text>
+</svg>

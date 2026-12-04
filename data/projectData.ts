@@ -13,19 +13,6 @@ export interface Project {
 
 export const projects: Project[] = [
   {
-    slug: "yolobun-studios",
-    title: "Yolobun Studios",
-    description: "A creative collective built on music, community, and culture.",
-    tech: ["Creative", "Community", "Culture", "Independent"],
-    demoUrl: "https://yolobun.com",
-    coverImage: "/images/project-covers/yolobun-studios.png",
-    screenshots: [
-      "/images/yolobun-studios-1.png",
-      "/images/yolobun-studios-2.png",
-      "/images/yolobun-studios-3.png",
-    ],
-  },
-  {
     slug: "app-expo",
     title: "Empluzzed",
     description:
@@ -46,7 +33,6 @@ export const projects: Project[] = [
       "A privacy-first browser tool that reads Instagram data exports locally, compares follower and following lists, and organizes mutuals and mismatches for review or CSV export.",
     tech: ["React", "Vite", "TypeScript", "Vitest"],
     githubUrl: "https://github.com/nothenrynguyen/only-friends",
-    demoUrl: "https://only-friends-lol.vercel.app",
     coverImage: "/images/project-covers/only-friends.png",
     screenshots: [
       "/images/only-friends-1.png",
@@ -60,7 +46,6 @@ export const projects: Project[] = [
       "A real-time event analytics platform that ingests application events and visualizes live metrics through an interactive dashboard. Events are processed by a FastAPI backend, stored in Postgres, and streamed to a Next.js frontend via WebSockets for instant updates. Built as a lightweight observability system for tracking user activity and event throughput.",
     tech: ["Next.js", "FastAPI", "PostgreSQL", "WebSockets", "TypeScript"],
     githubUrl: "https://github.com/nothenrynguyen/SignalFlow",
-    demoUrl: "https://signal-flow-eta.vercel.app",
     coverImage: "/images/project-covers/signal-flow.png",
     screenshots: [
       "/images/signalflow%20dashboard.png",
@@ -74,7 +59,6 @@ export const projects: Project[] = [
       "A full-stack cafe discovery platform where users can sign in with Google, leave detailed reviews, favorite cafes, and explore locations on an interactive map. Includes an admin moderation dashboard for importing, hiding, restoring, and deleting cafes in production.",
     tech: ["Next.js", "Supabase", "Prisma", "Mapbox", "TypeScript"],
     githubUrl: "https://github.com/nothenrynguyen/matchadex",
-    demoUrl: "https://matchadex.vercel.app",
     coverImage: "/images/project-covers/matcha-dex.png",
     screenshots: [
       "/images/md1.png",
@@ -89,7 +73,6 @@ export const projects: Project[] = [
       "A community digital flower garden where users can draw a flower, leave a message, and plant it for everyone to see. Built with React and Vite, backed by Supabase for real-time persistence, and deployed on Vercel.",
     tech: ["React", "Vite", "Supabase", "JavaScript", "CSS"],
     githubUrl: "https://github.com/nothenrynguyen/stay-in-bloom",
-    demoUrl: "https://stay-in-bloom.vercel.app",
     coverImage: "/images/project-covers/stay-in-bloom.png",
     screenshots: [
       "/images/sib1.png",

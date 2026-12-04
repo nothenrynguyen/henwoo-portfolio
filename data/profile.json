@@ -5,7 +5,7 @@
     "I'm a software engineer building clean, intuitive web experiences and learning how to design reliable, scalable systems. I studied computer science at UCLA and am now pursuing my master's at USC.",
     "At Keck Medicine of USC, I build research tools with React, FastAPI, and PostgreSQL. Previously, I worked on Vitu’s employee intranet and research and student-publication tools at UCLA.",
     "Previously, I was active on campus through Creative Labs, the Garrick Institute for the Risk Sciences, and the Daily Bruin — building real-time analytics pipelines, React dashboards for ML research tools, and UI components for UCLA's daily newspaper. Across all three, I focused on shipping clean, reliable interfaces for real users, from 50+ product testers to 5,000+ daily readers.",
-    "Outside of work, you can usually find me playing volleyball or making music. I run Yolobun Studios, a creative collective built on music, community, and culture."
+    "Outside of work, you can usually find me playing volleyball, making music, or spending time with friends."
   ],
   "socialLinks": {
     "github": "https://github.com/nothenrynguyen",
@@ -29,10 +29,10 @@
       "description": ", a free, all-in-one job aggregator for internships and early-career roles."
     },
     {
-      "prefix": "I run ",
-      "name": "Yolobun Studios",
-      "url": "https://yolobun.com",
-      "description": ", a creative collective built around music, community, and culture."
+      "prefix": "I'm also building ",
+      "name": "Doko",
+      "url": "https://joindoko.com",
+      "description": ", an iOS-first app for ravers and festival-goers to find shows and people to go with."
     }
   ],
   "gallery": [
